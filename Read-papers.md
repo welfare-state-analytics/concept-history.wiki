@@ -4,4 +4,8 @@ We want to have the abstract. A one paragraph general comment and ideas and take
 
 ## Experiments in 17th century English: manual versus automatic conceptual history
 
-(TODO: rephrase.) Previous research in conceptual history, the study of change over time of key terms and value systems, has been carried out manually using a restricted number of pre-identified texts. We propose that a method combining techniques from corpus and computational linguistics can be exploited to support conceptual history with semantic searches on a vast sample of texts. To exemplify this method, we focus on a fundamental concept in modern science, the experimental method, in order to trace when the pre-existing and primarily religious concept of experiment (or experience) took on its modern, scientific meaning. We contrast a manual ap- proach using the existing Early English Books Online search interface with an automatic method using corpus linguistics software and methods to turn the transcribed portion of the same dataset into a corpus. Both approaches allow us to separate the religious and scientific senses and plot their change over time. We observe a rapid change in the meaning of experimental from overwhelmingly re- ligious to largely scientific within the 1660s. However, the automatic corpus method is much more efficient and will support future scholars in carrying out iterative studies in a matter of minutes rather than through weeks of painstaking work. Such methodological innovation has the potential to support the formation of new research questions, which could not have been considered previously.
+Pumfrey, Rayson, Mariani (2012).
+
+- Example of replacing a manual method of studying a concept with an automatic one
+- Looked at the transformation of 'experimental' from a religious to a scientific concept
+- Classified contexts, relatively crude count-based method
