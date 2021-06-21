@@ -8,4 +8,5 @@ Pumfrey, Rayson, Mariani (2012).
 
 - Example of replacing a manual method of studying a concept with an automatic one
 - Looked at the transformation of 'experimental' from a religious to a scientific concept
+- Studied the relatively large EBBO corpus
 - Classified contexts, relatively crude count-based method
